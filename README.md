@@ -1,4 +1,4 @@
-# ACT-Unary-Clique-Lower-Bound
+# Unary Clique Lower Bound
 [![Verify Lean Proof](https://github.com/daniel-bilnoski/ACT-Unary-Clique-Lower-Bound/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/daniel-bilnoski/ACT-Unary-Clique-Lower-Bound/actions/workflows/ci.yml)
 Lean 4 formalization of a worst-case lower bound for unary clique formulas in unrestricted resolution, developed within Attainment Complexity Theory (ACT)
 # Worst-case unary clique in general resolution
